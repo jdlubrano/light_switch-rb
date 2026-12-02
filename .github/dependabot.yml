@@ -2,6 +2,10 @@ version: 2
 updates:
 - package-ecosystem: bundler
   directory: "/"
+  groups:
+    all-deps:
+      patterns:
+        - "*"
   schedule:
     interval: weekly
     time: "10:00"
